@@ -1,22 +1,35 @@
-# Knowledge Representation
+# Knowledge Representation and Insight Generation from Structured Datasets
 
 Welcome to the Knowledge Representation project, developed by Bit Bandits for the Intel Unnati Industrial Training Program 2024. This AI-powered tool is designed to process, analyze, and generate insights from structured datasets, empowering organizations to make data-driven decisions.
 
 ## Table of Contents
 
-1. [About the Project](#about-the-project)
-2. [Key Features](#key-features)
-3. [How It Works](#how-it-works)
-4. [Technical Details](#technical-details)
-5. [Installation](#installation)
-6. [Usage Guide](#usage-guide)
-7. [The Team](#the-team)
-8. [Contributing](#contributing)
-9. [License](#license)
+1. [Problem Statement](#problem-statement)
+2. [About the Project](#about-the-project)
+3. [Key Features](#key-features)
+4. [How It Works](#how-it-works)
+5. [Technical Details](#technical-details)
+6. [Installation](#installation)
+7. [Usage Guide](#usage-guide)
+8. [The Team](#the-team)
+9. [Contributing](#contributing)
+10. [License](#license)
+
+## Problem Statement
+
+### Objective
+
+The primary objective of this project is to develop an AI-based solution that can effectively represent knowledge and generate insights from any structured dataset. The solution should be capable of processing and analyzing structured data, identifying patterns, and generating meaningful insights that can aid in decision-making processes.
+
+### Challenge
+
+In the era of big data, organizations across various sectors are generating massive amounts of data every day. This data, if processed and analyzed correctly, can provide valuable insights that can significantly improve the decision-making process. However, the challenge lies in effectively representing this knowledge and extracting useful insights from it.
+
+Our task is to develop an AI-based solution that can handle this challenge. Using structured datasets from sources such as the UCI Machine Learning Repository, our solution processes these datasets, represents the knowledge contained within them effectively, and generates meaningful insights.
 
 ## About the Project
 
-Knowledge Representation is an advanced AI solution that transforms raw data into actionable knowledge. By leveraging machine learning and natural language processing, our tool provides a user-friendly interface for data analysis, visualization, and insight generation.
+Knowledge Representation is an advanced AI solution that transforms raw data into actionable knowledge. By leveraging machine learning and natural language processing, our tool provides a user-friendly interface for data analysis, visualization, and insight generation. It addresses the critical need for efficient data processing and insight extraction in the age of information overload.
 
 ## Key Features
 
