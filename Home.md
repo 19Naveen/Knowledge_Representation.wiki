@@ -12,8 +12,10 @@ Welcome to the Knowledge Representation project, developed by Bit Bandits for th
 6. [Installation](#installation)
 7. [Usage Guide](#usage-guide)
 8. [The Team](#the-team)
+<!--
 9. [Contributing](#contributing)
 10. [License](#license)
+-->
 
 ## Problem Statement
 
@@ -122,22 +124,11 @@ Meet the Bit Bandits:
 - [Pathmesh G](https://github.com/Pathmesh)
 - [Ponnarasu A](https://github.com/ponnarasua)
 
-## Contributing
-
-We welcome contributions to improve the Knowledge Representation tool. To contribute:
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-Please ensure your code adheres to our coding standards and includes appropriate tests.
-
+<!--
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
+-->
 ---
 
 Developed with ❤️ by Bit Bandits for the Intel Unnati Industrial Training Program 2024. For any questions or support, please open an issue in our GitHub repository.
