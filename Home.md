@@ -47,6 +47,8 @@ Knowledge Representation is an advanced AI solution that transforms raw data int
 
 ## How It Works
 
+![Process Flow](<img/Knowrep Process diagram - Bit Bandits.png>)
+
 1. **Upload**: Users upload their CSV files through the Streamlit interface.
 2. **Process**: The application pre-processes the data, handling encoding detection and basic cleaning.
 3. **Analyze**: Leveraging machine learning algorithms, the tool identifies patterns and generates insights.
@@ -57,6 +59,8 @@ Knowledge Representation is an advanced AI solution that transforms raw data int
 ## Technical Details
 
 ### Architecture
+
+![Architecture Diagram](</img/Knowrep Architecture diagram - Bit Bandits.png>)
 
 Our application is built on a modular architecture, with key components including:
 
@@ -79,7 +83,7 @@ Our application is built on a modular architecture, with key components includin
 - **Matplotlib & Seaborn**: For data visualization.
 - **LangChain**: For building applications with large language models.
 - **SQLAlchemy**: For database operations and SQL query generation.
-- **Google Generative AI**: For natural language processing and generation.
+- **Google Generative AI**: For natural language processing and generation, we used LLM: `gemini-pro`
 
 ## Installation
 
@@ -87,7 +91,7 @@ To set up the Knowledge Representation tool locally:
 
 1. Clone the repository:
    ```
-   git clone https://github.com/your-username/Knowledge_Representation.git
+   git clone https://github.com/19Naveen/Knowledge_Representation.git
    ```
 2. Navigate to the project directory:
    ```
