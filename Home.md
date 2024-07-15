@@ -60,7 +60,7 @@ Knowledge Representation is an advanced AI solution that transforms raw data int
 
 ### Architecture
 
-![Architecture Diagram](</img/Knowrep Architecture diagram - Bit Bandits.png>)
+![Architecture Diagram](</img/Knowrep Architecture diagram - Bit Bandits - Large.jpg>)
 
 Our application is built on a modular architecture, with key components including:
 
@@ -83,7 +83,7 @@ Our application is built on a modular architecture, with key components includin
 - **Matplotlib & Seaborn**: For data visualization.
 - **LangChain**: For building applications with large language models.
 - **SQLAlchemy**: For database operations and SQL query generation.
-- **Google Generative AI**: For natural language processing and generation, we used LLM: `gemini-pro`
+- **Google Generative AI LLM**: For natural language processing and generation, we used LLM: `gemini-pro`
 
 ## Installation
 
