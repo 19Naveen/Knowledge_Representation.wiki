@@ -9,12 +9,13 @@ Welcome to the Knowledge Representation project, developed by Bit Bandits for th
 3. [Key Features](#key-features)
 4. [How It Works](#how-it-works)
 5. [Technical Details](#technical-details)
-6. [Installation](#installation)
-7. [Usage Guide](#usage-guide)
-8. [The Team](#the-team)
+6. [Datasets Utilized and Analyzed](#Datasets-Utilized-and-Analayzed)
+7. [Installation](#installation)
+8. [Usage Guide](#usage-guide)
+9. [The Team](#the-team)
 <!--
-9. [Contributing](#contributing)
-10. [License](#license)
+10. [Contributing](#contributing)
+11. [License](#license)
 -->
 
 ## Problem Statement
@@ -84,6 +85,38 @@ Our application is built on a modular architecture, with key components includin
 - **LangChain**: For building applications with large language models.
 - **SQLAlchemy**: For database operations and SQL query generation.
 - **Google Generative AI LLM**: For natural language processing and generation, we used LLM: `gemini-pro`
+
+## Datasets Utilized and Analayzed
+
+## Weather Pattern Analysis (Classification)
+
+#### Dataset Overview
+11,586 weather observations with 11 features including temperature, humidity, wind speed, and atmospheric conditions.
+
+#### Key Findings
+1. **Temperature-Humidity Correlation**: Strong positive correlation (0.71) indicating a significant relationship between temperature and humidity levels.
+2. **Precipitation Dynamics**: Moderate positive correlation (0.42) between wind speed and precipitation probability, suggesting increased rainfall likelihood during windy conditions.
+3. **Visibility Factors**: Moderate negative correlation (-0.40) between cloud cover and visibility, highlighting the impact of cloud density on visual range.
+
+#### Actionable Insights
+1. Implement real-time monitoring systems for temperature and humidity to mitigate health risks during extreme weather events.
+2. Develop predictive models for precipitation based on wind speed data to improve weather forecasting accuracy.
+3. Optimize outdoor activity planning and travel logistics based on visibility and cloud cover predictions.
+---
+## Real Estate Market Insights (Regression)
+
+#### Dataset Overview
+Comprehensive data on Melbourne's real estate market, including property characteristics, pricing, and geographical information.
+
+#### Key Findings
+1. **Price Distribution**: Right-skewed distribution with a median of $870,000, indicating a concentration of properties in the mid-range market.
+2. **Geographical Trends**: Premium properties clustered in suburbs like Brighton and Toorak, with more affordable options in areas such as Werribee and Melton.
+3. **Property Type Analysis**: Houses dominate the market (70% of listings) and command higher prices compared to units and townhouses.
+
+#### Actionable Insights
+1. Develop targeted marketing strategies for different suburbs based on property types and local price points.
+2. Optimize pricing models to account for seasonal fluctuations and preferred sale methods in different areas.
+3. Focus urban development initiatives on high-value areas to enhance property desirability and values.
 
 ## Installation
 
